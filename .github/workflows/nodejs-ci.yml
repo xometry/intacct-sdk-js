@@ -30,10 +30,10 @@ jobs:
           jfrog_token: ${{ secrets.JFROG_TOKEN }}
 
       - name: Checkout 
-        uses: chainguard-actions/actions-checkout@1e091f3973ecf53ab121c0f252a96e857a236ef5 # v3.6.0
+        uses: chainguard-actions/actions-checkout@44c54598b257617371589c99ff0b52dab29a2bb4 # v3.7.0
       
       - name: Setup Node.js ${{ matrix.node-version }}
-        uses: chainguard-actions/actions-setup-node@a49e154d6f0fd6d9d86f407bca5dd16191c8c1b2 # v3.9.1
+        uses: chainguard-actions/actions-setup-node@106d0ad7ebc253e9e37b6ea0138f3edc719feb71 # v3.9.1
         with:
           node-version: ${{ matrix.node-version }}
           
